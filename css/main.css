@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("https://s.yimg.com/ny/api/res/1.2/wvxkePBWJ3NI6y8m7OH.Sw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA7Y2Y9d2VicA--/https://media.zenfs.com/en/madrid_universal_articles_561/3bd6b31f96f27ca42607fb616c22666c");
+  background-position: 100%;
+  background-size: cover;
+  scrollbar-width: none;
+}
+.COMAND {
+  text-align: center;
+  align-items: center;
+  padding: 100px 90px;
+  animation-name: animat;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  scrollbar-width: none;
+}
+
+.COMAND img {
+  width: 190px;
+  animation-delay: 1s;
+  animation-duration: 2s;
+  animation: 1s ease-in-out infinite;
+  animation-name: animat;
+  margin-bottom: 40px;
+  border: none;
+  scrollbar-width: none;
+}
+
+@keyframes animat {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+    color: gold;
+    border-radius: 50%;
+  }
+
+  75% {
+    transform: translateY(90px) rotate(90deg);
+    color: gray;
+    border-radius: 50%;
+  }
+
+  100% {
+    transform: translateY(180px) rotate(180deg);
+    background-color: gold;
+    border-radius: 50%;
+  }
+}
+
+button {
+  width: 5%;
+  margin: 23px 9px;
+  padding: 0px 70px;
+  animation-delay: 5s;
+  animation-duration: 5s;
+  animation: 1s ease-in-out infinite;
+  animation-name: anim2;
+  border: none;
+  background: transparent;
+  border-bottom: 5px solid white;
+  font-size: 50px;
+  text-align: center;
+  align-items: center;
+  scrollbar-width: none;
+}
+
+@keyframes anim2 {
+  0% {
+    transform: translateX(-0px);
+  }
+  75% {
+    transform: translateX(900px);
+  }
+  100% {
+    transform: translateX(1000px);
+  }
+}
+
+.block .btn {
+  box-shadow: -16px -16px 20px black;
+}
+
+.COMAND h1 {
+  font-size: 80px;
+  margin-right: 50px;
+  text-transform: uppercase;
+  color: gold;
+  font-weight: 900;
+  border-bottom: 12px solid gold;
+  padding: 5px 26px;
+  margin-top: 130px;
+  background-color: blue;
+  border-top-left-radius: 200px;
+  border-bottom-right-radius: 200px;
+}
+
+.COMAND h2 {
+  font-size: 80px;
+  margin-left: 50px;
+  text-transform: uppercase;
+  color: gold;
+  font-weight: 900;
+  border-bottom: 12px solid gold;
+  margin-top: 130px;
+  background-color: blue;
+  border-bottom-left-radius: 200px;
+  border-top-right-radius: 200px;
+  padding: 5px 20px;
+
+}
